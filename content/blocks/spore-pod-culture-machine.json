@@ -1,0 +1,29 @@
+{
+  "type": "GenericCrafter",
+  "name": "spore pod culture machine",
+  "description": "spore pod,probably so",
+  "size": 2,
+  "buildTime": 400
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 400,
+  "consumes": {
+    "power": 12,
+    "items": {
+      "items": [
+        "spore-pod/2",
+        "radium-bar/5"
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "mutant-spores",
+    "amount": 1
+  },
+  "requirements": [
+    "metal/5",
+    "carbon-steel/3"
+  ],
+  "category": "crafting",
+  "research": "graphite-press"
+}

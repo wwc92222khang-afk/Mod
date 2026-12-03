@@ -1,0 +1,45 @@
+{
+  "type": "GenericCrafter",
+  "name": "artillery-shell-production",
+  "description": "create shell",
+  "size": 2,
+  "buildTime": 240
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 90,
+  "consumes": {
+    "power": 1.2,
+    "items": {
+      "items": [
+        "metal/5",
+        "blast-compound/5"
+      ]
+    },
+    "liquid": "cryofluid/1"
+  },
+  "outputItem": {
+    "item": "shell",
+    "amount": 1
+  },
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-rotor",
+        "rotateSpeed": 2,
+        "x": 8,
+        "y": 0
+      }
+    ]
+  },
+  "requirements": [
+    "metal/80",
+    "titanium/60"
+  ],
+  "category": "crafting",
+  "research": "graphite-press"
+}

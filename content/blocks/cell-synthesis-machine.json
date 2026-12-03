@@ -1,0 +1,27 @@
+{
+  "type": "UnitFactory",
+  "name": "cell synthesis machine",
+  "description": "cell synthesis",
+  "size": 2,
+  "health": 500,
+  "category": "units",
+  "requirements": [
+    "metal/5",
+    "carbon-steel/2",
+    "radium-bar/1"
+  ],
+  "consumes": {
+    "power": 3
+  },
+  "plans": [
+    {
+      "unit": "artificial-organisms",
+      "requirements": [
+        "radium-bar/3",
+        "carbon-steel/2"
+      ],
+      "time": 650
+    }
+  ],
+  "research": "ground-factory"
+}

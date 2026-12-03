@@ -1,0 +1,19 @@
+type: ConsumeGenerator
+name: "nuclear-power-plant"
+description: "nuclear! "
+size: 3
+health: 500
+powerProduction: 80 
+itemDuration: 30
+consumes: {
+  items: [
+   "radium-bar/5"
+  ]
+}
+requirements: [
+  "carbon-steel/5",
+  "metal/13",
+  "neutron-residue/20"
+]
+category: power
+research: combustion-generator

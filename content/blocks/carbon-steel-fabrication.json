@@ -1,0 +1,29 @@
+{
+  "type": "GenericCrafter",
+  "name": "carbon-steel-fabrication",
+  "description": "carbon steel,good",
+  "size": 2,
+  "buildTime": 300
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 120,
+  "consumes": {
+    "power": 10,
+    "items": {
+      "items": [
+        "neutron-residue/5",
+        "metal/5"
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "carbon-steel",
+    "amount": 1
+  },
+  "requirements": [
+    "metal/20",
+    "titanium/60"
+  ],
+  "category": "crafting",
+  "research": "graphite-press"
+}

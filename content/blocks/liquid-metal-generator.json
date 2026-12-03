@@ -1,0 +1,20 @@
+type: ConsumeGenerator
+name: "liquid-metal-generator"
+description: "use metal and blast compound "
+size: 2
+health: 300
+powerProduction: 20 
+itemDuration: 30
+consumes: {
+  items: [
+   "metal/5",
+   "blast-compound/5"
+  ]
+}
+requirements: [
+  "titanium/50",
+  "metal/40",
+  "copper/20"
+]
+category: power
+research: combustion-generator

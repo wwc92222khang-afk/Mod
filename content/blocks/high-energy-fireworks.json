@@ -1,0 +1,41 @@
+
+{
+  "type": "PowerTurret",
+  "name": "high-energy-fireworks",
+  "description": "fire!!!!",
+  "size": 5,
+  "health": 1200,
+  "buildTime": 180,
+
+  "range": 200,
+  "reload": 120,
+  "rotateSpeed": 2,
+
+  "consumes": {
+    "power": 6,
+    "items": [
+      "metal/5"
+    ]
+  },
+
+  "shootType": {
+    "type": "LaserBulletType",
+    "damage": 500,
+    "length": 200,
+    "width": 30,
+    "colors": [
+      "ff0000",
+      "db0000",
+      "c00000"
+    ]
+  },
+
+  "requirements": [
+    "metal/80",
+    "titanium/60",
+    "carbon-steel/8"
+  ],
+
+  "category": "turret",
+  "research": "physic-gun"
+}

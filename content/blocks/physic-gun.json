@@ -1,0 +1,38 @@
+{
+  "type": "ItemTurret",
+  "name": "physic-gun",
+  "description": "the physic",
+  "size": 5,
+  "buildTime": 240,
+  "health": 250,
+  "category": "turret",
+  "requirements": [
+    "metal/20",
+    "titanium/20",
+    "carbon-steel/5"
+  ],
+  "range": 300,
+
+  "recoil": 20,
+  "recoilTime": 60,
+  "recoilPow": 1.8,
+
+  "reload": 100,
+  "rotateSpeed": 0.5,
+  "consumes": {
+    "power": 5
+  },
+  "ammoTypes": {
+    "shell": {
+      "type": "BasicBulletType",
+      "speed": 20,
+      "damage": 300,
+      "lifetime": 30,
+      "width": 7,
+      "height": 13,
+      "splashDamage": 45,
+      "splashDamageRadius": 480
+    }
+  }
+}
+

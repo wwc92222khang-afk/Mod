@@ -1,0 +1,28 @@
+{
+  "type": "GenericCrafter",
+  "name": "artificial-radium-production",
+  "description": "radium!!!!!",
+  "size": 2,
+  "buildTime": 240
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 90,
+  "consumes": {
+    "power": 10,
+    "items": {
+      "items": [
+        "neutron-residue/8"
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "radium-bar",
+    "amount": 1
+  },
+  "requirements": [
+    "metal/15",
+    "carbon-steel/5"
+  ],
+  "category": "crafting",
+  "research": "graphite-press"
+}

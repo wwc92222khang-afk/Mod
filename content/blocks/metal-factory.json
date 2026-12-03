@@ -1,0 +1,28 @@
+{
+  "type": "GenericCrafter",
+  "name": "metal-factory",
+  "description": "create metal",
+  "size": 2,
+  "buildTime": 180
+  "hasPower": true,
+  "hasItems": true,
+  "craftTime": 90,
+  "consumes": {
+    "power": 8,
+    "items": {
+      "items": [
+        "titanium/5"
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "metal",
+    "amount": 1
+  },
+  "requirements": [
+    "copper/80",
+    "titanium/60"
+  ],
+  "category": "crafting",
+  "research": "graphite-press"
+}
