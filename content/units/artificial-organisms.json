@@ -1,0 +1,29 @@
+{
+  "type": "mech",
+  "name": "artificial organisms",
+  "description": "artificial organisms,kaboom",
+  "health": 800,
+  "speed": 0.6,
+  "hitSize": 35,
+  "weapons": [
+    {
+      "name": "good-mod-blade",
+      "x": 0,
+      "y": 8,
+      "reload": 90,
+      "rotate": true,
+      "shootSound": "laser",
+      "bullet": {
+        "type": "ContinuousLaserBulletType",
+        "damage": 140,
+        "length": 180,
+        "width": 16,
+        "lifetime": 20,
+        "sideAngle": 25,
+        "sideWidth": 0.6,
+        "sideLength": 40,
+        "colors": ["0000FFFF", "00FFFFFF", "ffffff"]
+      }
+    }
+  ]
+}

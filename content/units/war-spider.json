@@ -1,0 +1,33 @@
+{
+  "type": "legs",
+  "name": "war-spider",
+  "description": "A nightmare for the enemy, trust me.",
+  "health": 650,
+  "armor": 20,
+  "speed": 4,
+  "hitSize": 13,
+  "legCount": 8,
+  "legLength": 45,
+  "legSpeed": 35,
+  "legForwardScl": 3,
+  "legMoveSpace": 1.2,
+  "allowLegStep": true,
+  "hovering": true,
+  "weapons": [
+    {
+      "name": "war-spider",
+      "x": 0,
+      "y": 2,
+      "reload": 10,
+      "rotate": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 90,
+        "damage": 100,
+        "lifetime": 45,
+        "width": 7,
+        "height": 10
+      }
+    }
+  ]
+}
