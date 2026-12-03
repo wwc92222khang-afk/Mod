@@ -1,0 +1,12 @@
+{
+  "name": "carbon-steel",
+  "description": "metal+",
+  "color": "ffffff",
+  "cost": 1.5,
+  "hardness": 4,
+  "flammability": 0.1,
+  "explosiveness": 0,
+  "radioactivity": 0,
+  "charge": 0,
+  "research": "graphite"
+}

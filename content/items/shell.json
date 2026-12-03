@@ -1,0 +1,12 @@
+{
+  "name": "shell",
+  "description": "shell in canon",
+  "color": "ffffff",
+  "cost": 1.5,
+  "hardness": 4,
+  "flammability": 300,
+  "explosiveness": 200,
+  "radioactivity": 0,
+  "charge": 0,
+  "research": "graphite"
+}

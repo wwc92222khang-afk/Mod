@@ -1,0 +1,12 @@
+{
+  "name": "radium-bar",
+  "description": "radium,radium",
+  "color": "ffffff",
+  "cost": 1.5,
+  "hardness": 4,
+  "flammability": 200,
+  "explosiveness": 0,
+  "radioactivity": 200,
+  "charge": 0,
+  "research": "graphite"
+}

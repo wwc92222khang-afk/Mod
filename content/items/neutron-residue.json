@@ -1,0 +1,12 @@
+{
+  "name": "neutron-residue",
+  "description": "make carbon steel",
+  "color": "ffffff",
+  "cost": 1.5,
+  "hardness": 4,
+  "flammability": 50,
+  "explosiveness": 0,
+  "radioactivity": 100,
+  "charge": 0,
+  "research": "graphite"
+}
